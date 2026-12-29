@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/web-marketing-and-designs-woodstock/sitemap.xml
+Sitemap: https://local-business-guides.github.io/web-marketing-and-designs-woodstock/news-sitemap.xml
